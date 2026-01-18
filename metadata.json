@@ -1,0 +1,9 @@
+
+{
+  "name": "Elysian Fashion AI",
+  "description": "A high-end, minimalist fashion consultant providing real-time video-based styling advice powered by Gemini Live API.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
